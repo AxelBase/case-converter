@@ -1,0 +1,61 @@
+/* src/app.css */
+:root {
+  --brand-violet: #924E7D;
+  --brand-violet-hover: #7a3f68;
+  --brand-violet-light: #fdf7fb;
+  --brand-violet-soft: rgba(146, 78, 125, 0.1);
+  --glass-white: rgba(255, 255, 255, 0.9);
+}
+
+body {
+  background-color: #fcfafc;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: #333;
+  /* Space for fixed footer and sticky header */
+  padding-bottom: 80px; 
+}
+
+/* Bubbly Card Style */
+.card {
+  border: none;
+  border-radius: 24px;
+  background: white;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 10px 30px var(--brand-violet-soft);
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.01);
+  box-shadow: 0 20px 40px rgba(146, 78, 125, 0.15) !important;
+}
+
+/* Smooth Scrolling for Anchor Links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Selection Color */
+::selection {
+  background: var(--brand-violet);
+  color: white;
+}
+
+.text-violet {
+  color: var(--brand-violet);
+}
+
+.btn-primary-violet {
+  background-color: var(--brand-violet);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 10px 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary-violet:hover {
+  background-color: var(--brand-violet-hover);
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px var(--brand-violet-soft);
+}
